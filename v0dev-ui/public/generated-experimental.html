@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NVIDIA Experimental Variant</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #09070f;
+    --panel: rgba(18, 14, 30, 0.84);
+    --line: rgba(200, 240, 77, 0.14);
+    --text: #f4f0ff;
+    --muted: #a59bb7;
+    --accent: #c8f04d;
+    --hot: #ff7e5f;
+  }
+  body {
+    font-family: "Trebuchet MS", "Arial", sans-serif;
+    background:
+      radial-gradient(circle at 10% 10%, rgba(200, 240, 77, 0.16), transparent 20%),
+      radial-gradient(circle at 90% 25%, rgba(255, 126, 95, 0.12), transparent 20%),
+      linear-gradient(180deg, #09070f 0%, #0d0a16 40%, #08060c 100%);
+    color: var(--text);
+  }
+  a { color: inherit; text-decoration: none; }
+  .page {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    min-height: 100vh;
+  }
+  .rail {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    padding: 28px 22px;
+    border-right: 1px solid var(--line);
+    background: rgba(9, 7, 15, 0.86);
+    backdrop-filter: blur(12px);
+  }
+  .brand { font-size: 28px; font-weight: 700; letter-spacing: -0.04em; color: var(--accent); }
+  .rail-copy, .card-copy, .hero-copy, .meta { color: var(--muted); line-height: 1.7; }
+  .meta, .section-tag {
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 11px;
+  }
+  .rail nav { display: grid; gap: 12px; margin-top: 28px; }
+  .rail nav a {
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+  }
+  .content { padding: 22px 22px 64px; }
+  .hero {
+    min-height: 72vh;
+    border: 1px solid var(--line);
+    border-radius: 36px;
+    padding: 36px;
+    background:
+      radial-gradient(circle at 30% 20%, rgba(200, 240, 77, 0.14), transparent 24%),
+      radial-gradient(circle at 78% 30%, rgba(255, 126, 95, 0.12), transparent 18%),
+      linear-gradient(135deg, rgba(20, 15, 31, 0.96) 0%, rgba(11, 9, 18, 0.92) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: -100px;
+    top: -120px;
+    border-radius: 38% 62% 47% 53% / 57% 42% 58% 43%;
+    background: linear-gradient(135deg, rgba(200, 240, 77, 0.16), rgba(255, 126, 95, 0.1));
+    filter: blur(4px);
+  }
+  h1 {
+    font-size: clamp(56px, 8vw, 112px);
+    line-height: 0.9;
+    letter-spacing: -0.08em;
+    max-width: 760px;
+    position: relative;
+    z-index: 1;
+  }
+  h1 span { color: var(--accent); }
+  .hero-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+    font-size: 18px;
+    margin-top: 18px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 26px;
+    padding: 14px 20px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #101406;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+  }
+  .mosaic {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+  }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 22px;
+    background: var(--panel);
+    backdrop-filter: blur(14px);
+    min-height: 220px;
+  }
+  .card.large { grid-column: span 3; }
+  .card.medium { grid-column: span 2; }
+  .card.tall { min-height: 280px; }
+  .card-title {
+    font-size: 28px;
+    line-height: 1;
+    letter-spacing: -0.06em;
+    margin: 10px 0 12px;
+  }
+  .pulse {
+    width: 100%;
+    height: 96px;
+    border-radius: 22px;
+    margin-top: 18px;
+    background:
+      linear-gradient(90deg, rgba(200, 240, 77, 0.12), rgba(255, 126, 95, 0.12)),
+      linear-gradient(135deg, #151024 0%, #0d0a16 100%);
+  }
+  @media (max-width: 960px) {
+    .page { grid-template-columns: 1fr; }
+    .rail { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--line); }
+    .mosaic { grid-template-columns: 1fr; }
+    .card.large, .card.medium { grid-column: span 1; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <aside class="rail">
+      <div class="brand">NVIDIA</div>
+      <p class="rail-copy" style="margin-top:14px;">Experimental mode bends the NVIDIA homepage into an asymmetric exploratory surface without changing the underlying content themes.</p>
+      <nav>
+        <a href="#ai">AI systems</a>
+        <a href="#sim">Simulation</a>
+        <a href="#robotics">Robotics</a>
+        <a href="#cloud">Cloud</a>
+      </nav>
+      <p class="meta" style="margin-top:28px;">Interaction Personality / Experimental</p>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <div class="meta">Dell Technologies World 2026</div>
+        <h1>What if the <span>NVIDIA platform</span> felt unstable in the best way?</h1>
+        <p class="hero-copy">The experimental variant keeps AI infrastructure, Omniverse, robotics, and cloud systems intact, but restructures them into a nonlinear field of modules and pulses.</p>
+        <a class="cta" href="#ai">Enter the mosaic</a>
+      </section>
+
+      <section class="mosaic" id="ai">
+        <article class="card large tall">
+          <div class="section-tag">Artificial Intelligence</div>
+          <h2 class="card-title">Blackwell racks, NIM services, and world models collide in one opening block.</h2>
+          <p class="card-copy">Instead of a conventional hero-to-carousel path, the page breaks AI capability into layered surfaces that feel exploratory.</p>
+          <div class="pulse"></div>
+        </article>
+        <article class="card medium" id="sim">
+          <div class="section-tag">Design and Simulation</div>
+          <h2 class="card-title">Omniverse becomes a living systems panel.</h2>
+          <p class="card-copy">Digital twins for factories, vehicles, and buildings are pulled into the same restless language.</p>
+        </article>
+        <article class="card medium">
+          <div class="section-tag">Gaming and Creating</div>
+          <h2 class="card-title">RTX and DLSS show up as ambient energy, not just product cards.</h2>
+          <p class="card-copy">The consumer stack becomes part of the site rhythm instead of a standalone rail.</p>
+        </article>
+        <article class="card medium" id="robotics">
+          <div class="section-tag">Robotics and Edge AI</div>
+          <h2 class="card-title">Isaac, Jetson, and warehouse autonomy in a denser module.</h2>
+          <p class="card-copy">Physical AI feels close, active, and still unresolved.</p>
+        </article>
+        <article class="card medium">
+          <div class="section-tag">Automotive</div>
+          <h2 class="card-title">Drive Thor turns into a hot-node summary instead of a formal landing section.</h2>
+          <p class="card-copy">Fast, visceral, and intentionally a little strange.</p>
+        </article>
+        <article class="card large" id="cloud">
+          <div class="section-tag">Data Center and Cloud</div>
+          <h2 class="card-title">Cloud GPUs, networking fabrics, and global inference end the story with a wide terminal card.</h2>
+          <p class="card-copy">This variant exists to prove the personality selection now changes the actual generated site output.</p>
+          <div class="pulse"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

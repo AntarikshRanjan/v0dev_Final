@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NVIDIA Brutalist Variant</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    background: #f1efdf;
+    color: #060606;
+  }
+  a { color: inherit; text-decoration: none; }
+  .banner, .hero, .grid, .footer {
+    border-bottom: 4px solid #060606;
+  }
+  .banner {
+    padding: 14px 18px;
+    background: #c2ff2a;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 14px;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 18px;
+    border-bottom: 4px solid #060606;
+    background: #ffffff;
+    text-transform: uppercase;
+  }
+  .brand { font-size: 34px; letter-spacing: -0.05em; }
+  .nav-links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+  .hero {
+    padding: 28px 18px 36px;
+    background:
+      linear-gradient(0deg, rgba(194, 255, 42, 0.12), rgba(194, 255, 42, 0.12)),
+      #ffffff;
+  }
+  .eyebrow, .card-tag, .footer-tag {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: clamp(64px, 12vw, 172px);
+    line-height: 0.88;
+    letter-spacing: -0.08em;
+    max-width: 1200px;
+  }
+  .hero p, .card-copy, .footer-copy {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-top: 20px;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 14px 18px;
+    border: 3px solid #060606;
+    text-transform: uppercase;
+    font-size: 14px;
+    background: #fff;
+  }
+  .btn.primary { background: #060606; color: #c2ff2a; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .card {
+    min-height: 320px;
+    border-right: 4px solid #060606;
+    border-top: 4px solid #060606;
+    padding: 22px 18px 20px;
+    background: #f7f4e5;
+  }
+  .card:nth-child(3n) { border-right: none; }
+  .card:nth-child(2) { background: #ffffff; }
+  .card:nth-child(4) { background: #c2ff2a; }
+  .card:nth-child(5) { background: #ffffff; }
+  .card:nth-child(6) { background: #efe7ff; }
+  .card-title {
+    font-size: 40px;
+    line-height: 0.95;
+    letter-spacing: -0.05em;
+    max-width: 360px;
+  }
+  .footer {
+    padding: 24px 18px 40px;
+    background: #ffffff;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 18px;
+  }
+  .footer a {
+    display: block;
+    font-family: Arial, sans-serif;
+    margin-top: 12px;
+    font-size: 15px;
+  }
+  @media (max-width: 900px) {
+    .grid, .footer-grid { grid-template-columns: 1fr; }
+    .card { border-right: none; }
+    .nav { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+  <div class="banner">Interaction Personality: Brutalist / same NVIDIA source material, radically different visual output.</div>
+  <header class="nav">
+    <div class="brand">NVIDIA</div>
+    <div class="nav-links">
+      <a href="#ai">AI</a>
+      <a href="#sim">Simulation</a>
+      <a href="#gaming">Gaming</a>
+      <a href="#cloud">Cloud</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Dell Technologies World 2026</div>
+    <h1>ACCELERATED COMPUTING WITHOUT POLISH.</h1>
+    <p>The brutalist personality breaks the homepage into loud, hard-edged blocks. Same NVIDIA story, but now the site behaves like a poster wall rather than a glossy launch keynote.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#ai">Open AI Stack</a>
+      <a class="btn" href="#cloud">See Infrastructure</a>
+    </div>
+  </section>
+
+  <main class="grid">
+    <article class="card" id="ai">
+      <div class="card-tag">AI Infrastructure</div>
+      <h2 class="card-title">BLACKWELL SYSTEMS. NIM. WORLD MODELS.</h2>
+      <p class="card-copy">Frontier training clusters, deployment surfaces, and physical AI models presented with zero decorative cushioning.</p>
+    </article>
+    <article class="card" id="sim">
+      <div class="card-tag">Design and Simulation</div>
+      <h2 class="card-title">OMNIVERSE FOR DIGITAL TWINS AT INDUSTRIAL SCALE.</h2>
+      <p class="card-copy">Architecture, automotive, and manufacturing rendered as direct capability statements.</p>
+    </article>
+    <article class="card" id="gaming">
+      <div class="card-tag">Gaming and Creating</div>
+      <h2 class="card-title">RTX. DLSS. BROADCAST. LOUD ENOUGH TO FEEL LIKE HARDWARE.</h2>
+      <p class="card-copy">Consumer products become billboard-size declarations instead of glossy feature cards.</p>
+    </article>
+    <article class="card">
+      <div class="card-tag">Automotive</div>
+      <h2 class="card-title">DRIVE THOR FOR SOFTWARE-DEFINED VEHICLES.</h2>
+      <p class="card-copy">Autonomous systems, fleet intelligence, and cockpit compute in one striking module.</p>
+    </article>
+    <article class="card">
+      <div class="card-tag">Robotics</div>
+      <h2 class="card-title">ISAAC AND JETSON PUSH PHYSICAL AI OFF THE SCREEN.</h2>
+      <p class="card-copy">Warehouse systems, humanoids, and visual inspection feel immediate and raw.</p>
+    </article>
+    <article class="card" id="cloud">
+      <div class="card-tag">Data Center and Cloud</div>
+      <h2 class="card-title">GPU RACKS. FABRICS. CLOUD REGIONS. DIRECTLY STATED.</h2>
+      <p class="card-copy">This variant proves the selected personality now changes the site design itself.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-tag">Why it changes</div>
+        <p class="footer-copy">Personality selection is no longer cosmetic. The preview source is swapped to a distinct HTML build for each variant.</p>
+      </div>
+      <div>
+        <div class="footer-tag">Developer Links</div>
+        <a href="#">CUDA Toolkit</a>
+        <a href="#">NGC Catalog</a>
+        <a href="#">Documentation</a>
+      </div>
+      <div>
+        <div class="footer-tag">Company</div>
+        <a href="#">Newsroom</a>
+        <a href="#">Careers</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

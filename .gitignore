@@ -1,0 +1,7 @@
+
+# Generated/dependency artifacts
+node_modules/
+.next/
+venv/
+.vercel/
+.DS_Store
